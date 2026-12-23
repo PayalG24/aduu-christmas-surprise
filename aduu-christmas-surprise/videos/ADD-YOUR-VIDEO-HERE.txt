@@ -1,0 +1,6 @@
+Add your personal video to this folder and name it exactly: aduu-special-video.mp4
+
+The website already points to videos/aduu-special-video.mp4.
+MP4 (H.264 video + AAC audio) is recommended for broad browser support.
+The Choose your video button on the video page is only a temporary local preview;
+copy the actual video file into this folder before deploying the website.

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#74172d" />
+  <title>A Christmas Story for Adii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-glow ambient-glow-one" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen cover-screen" id="coverScreen">
+      <div class="top-note"><span class="tiny-star">✦</span> A LITTLE CHRISTMAS STORY <span class="tiny-star">✦</span></div>
+      <div class="santa-buddy" aria-hidden="true">
+        <span class="santa-emoji">🎅</span>
+        <span class="santa-note">Ho ho ho!<br /><b>A little surprise for Adii</b></span>
+        <span class="santa-gift">🎁</span>
+      </div>
+
+      <div class="cover-content">
+        <p class="eyebrow">A season full of little wonders</p>
+        <h1>For <span>Adii</span></h1>
+        <p class="cover-script">My Sunflower</p>
+        <div class="gold-divider"><span>✧</span></div>
+        <p class="cover-description">Some people make every season feel warmer.<br />This little winter wonderland is for one of them.</p>
+        <button class="open-button" id="openLetterButton" type="button">
+          <span>Open your Christmas surprise</span><span class="button-arrow">→</span>
+        </button>
+        <p class="small-promise">Made with warmth, wonder, and all my thoughts.</p>
+      </div>
+
+      <div class="bottom-decoration" aria-hidden="true">
+        <span class="pine pine-left">🎄</span>
+        <span class="bottom-gifts" aria-hidden="true">🎁　🎁　🎁</span><span class="horizon-line"></span>
+        <span class="pine pine-right">🎄</span>
+      </div>
+      <div class="corner-ornament corner-ornament-left" aria-hidden="true">✧</div>
+      <div class="corner-ornament corner-ornament-right" aria-hidden="true">✧</div>
+    </section>
+
+    <section class="screen letter-screen hidden" id="letterScreen" aria-labelledby="letterTitle">
+      <button class="back-button" id="backButton" type="button">← Back to the beginning</button>
+      <div class="letter-wrap">
+        <div class="letter-heading">
+          <p class="eyebrow">A note from my thoughts</p>
+          <h2 id="letterTitle">To my <span>Sunflower</span></h2>
+          <p class="letter-date">A little reminder, wrapped in Christmas magic</p>
+        </div>
+        <article class="letter-paper">
+          <div class="paper-sparkle" aria-hidden="true">✧</div>
+          <p class="salutation">Heyy, My Sunflower,</p>
+          <p>I always want to see you happy.</p>
+          <p>I'll always be there for you, always.</p>
+          <p>I've given everything wholeheartedly, with no selfish reasons, ever.</p>
+          <p>I wish you all the success, love, and happiness in the world. I will always want to see you happy, and I will always cherish our memories.</p>
+          <p>I know you will achieve everything you've ever wanted.</p>
+          <p>And yes, <strong>nobody means NOBODY can ever take your place in my life.</strong></p>
+          <p>You are my once-in-a-lifetime kind of person.</p>
+          <p>Thank you for everything you've done for me — for making me laugh, for making me feel comfortable, and for being someone I can be myself with.</p>
+          <p class="home-line">YOU ARE MY HOME.</p>
+          <p class="letter-signoff">With all my warmth, <span>always.</span></p>
+        </article>
+        <p class="letter-footer">This is only the beginning of your little Christmas surprise. <span>✦</span></p>
+        <div class="letter-next-wrap">
+          <button class="open-button" id="openGiftsButton" type="button">
+            <span>There are little gifts for you</span><span class="button-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen gifts-screen hidden" id="giftsScreen" aria-labelledby="giftsTitle">
+      <button class="back-button" id="backToLetterButton" type="button">← Back to your letter</button>
+      <div class="gifts-wrap">
+        <div class="letter-heading gifts-heading">
+          <p class="eyebrow">A few things I hope you never forget</p>
+          <h2 id="giftsTitle">Little gifts for <span>Adii</span></h2>
+          <p class="gifts-intro">These aren't things you can wrap in paper. They're little pieces of my thoughts. Open them one by one. ❤️</p>
+        </div>
+
+        <div class="gift-grid">
+          <article class="gift-card" data-gift-card>
+            <p class="gift-number">01 · A LITTLE PROMISE</p>
+            <div class="gift-illustration" aria-hidden="true">
+              <div class="gift-glow"><span>♥</span><i>✧</i><b>✦</b></div>
+              <div class="gift-base"></div>
+              <div class="gift-ribbon gift-ribbon-vertical"></div>
+              <div class="gift-ribbon-horizontal"></div>
+              <div class="gift-lid"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-left"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-right"></div>
+              <div class="gift-bow"><span class="bow-loop bow-loop-left"></span><span class="bow-loop bow-loop-right"></span><span class="bow-knot"></span><span class="bow-tail bow-tail-left"></span><span class="bow-tail bow-tail-right"></span></div>
+              <span class="gift-spark gift-spark-one">✦</span><span class="gift-spark gift-spark-two">✧</span>
+            </div>
+            <div class="gift-reveal" role="status" aria-live="polite" hidden>
+              <span class="gift-reveal-kicker">A little note for you</span>
+              <p>I promise to always have your back, stand by you through every high and low, believe in you even when you doubt yourself, and never let you feel like you're facing the world alone. Whatever comes our way, remember, we're a team. Always. </p>
+              <span class="gift-reveal-heart">♥</span>
+            </div>
+            <h3>A promise, always</h3>
+            <p class="gift-teaser">For the days when you need a reminder.</p>
+            <button class="gift-open-button" type="button" aria-expanded="false">Unwrap this gift <span>↗</span></button>
+          </article>
+
+          <article class="gift-card" data-gift-card>
+            <p class="gift-number">02 · A LITTLE BELIEF</p>
+            <div class="gift-illustration gift-illustration-2" aria-hidden="true">
+              <div class="gift-glow"><span>♥</span><i>✧</i><b>✦</b></div>
+              <div class="gift-base"></div>
+              <div class="gift-ribbon gift-ribbon-vertical"></div>
+              <div class="gift-ribbon-horizontal"></div>
+              <div class="gift-lid"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-left"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-right"></div>
+              <div class="gift-bow"><span class="bow-loop bow-loop-left"></span><span class="bow-loop bow-loop-right"></span><span class="bow-knot"></span><span class="bow-tail bow-tail-left"></span><span class="bow-tail bow-tail-right"></span></div>
+              <span class="gift-spark gift-spark-one">✦</span><span class="gift-spark gift-spark-two">✧</span>
+            </div>
+            <div class="gift-reveal" role="status" aria-live="polite" hidden>
+              <span class="gift-reveal-kicker">A little note for you</span>
+              <p>I promise to always be your biggest cheerleader, to believe in you, celebrate your wins, stand by you through your failures, and remind you every day that you are capable of achieving everything you dream of.</p>
+              <span class="gift-reveal-heart">♥</span>
+            </div>
+            <h3>Your biggest cheerleader</h3>
+            <p class="gift-teaser">For every dream you're chasing.</p>
+            <button class="gift-open-button" type="button" aria-expanded="false">Unwrap this gift <span>↗</span></button>
+          </article>
+
+          <article class="gift-card" data-gift-card>
+            <p class="gift-number">03 · A LITTLE TRUTH</p>
+            <div class="gift-illustration gift-illustration-3" aria-hidden="true">
+              <div class="gift-glow"><span>♥</span><i>✧</i><b>✦</b></div>
+              <div class="gift-base"></div>
+              <div class="gift-ribbon gift-ribbon-vertical"></div>
+              <div class="gift-ribbon-horizontal"></div>
+              <div class="gift-lid"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-left"></div>
+              <div class="gift-ribbon-fall gift-ribbon-fall-right"></div>
+              <div class="gift-bow"><span class="bow-loop bow-loop-left"></span><span class="bow-loop bow-loop-right"></span><span class="bow-knot"></span><span class="bow-tail bow-tail-left"></span><span class="bow-tail bow-tail-right"></span></div>
+              <span class="gift-spark gift-spark-one">✦</span><span class="gift-spark gift-spark-two">✧</span>
+            </div>
+            <div class="gift-reveal" role="status" aria-live="polite" hidden>
+              <span class="gift-reveal-kicker">A little note for you</span>
+              <p>I promise to always remind you how special you are to me. There's truly no one quite like you, and I hope you never doubt how much you mean to me. You're one of a kind, and I'm so lucky to have you.</p>
+              <span class="gift-reveal-heart">♥</span>
+            </div>
+            <h3>One of a kind</h3>
+            <p class="gift-teaser">For the place you hold in my life.</p>
+            <button class="gift-open-button" type="button" aria-expanded="false">Unwrap this gift <span>↗</span></button>
+          </article>
+        </div>
+        <p class="gifts-footer">No ribbon could ever hold all the thoughts in these little gifts. <span>✦</span></p>
+        <div class="letter-next-wrap gifts-next-wrap">
+          <button class="open-button" id="openMemoriesButton" type="button">
+            <span>Take a little walk down memory lane</span><span class="button-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen memories-screen hidden" id="memoriesScreen" aria-labelledby="memoriesTitle">
+      <button class="back-button" id="backToGiftsButton" type="button">← Back to your little gifts</button>
+      <div class="memories-wrap">
+        <div class="letter-heading memories-heading">
+          <p class="eyebrow">One little moment, held close</p>
+          <h2 id="memoriesTitle">A memory <span>for always</span></h2>
+          <p class="memories-intro">We may have just one picture here, but it holds a moment I want to keep close. Some memories don't need a whole album to mean everything. ❤️</p>
+        </div>
+
+        <div class="memory-garland" aria-hidden="true">
+          <span>✦</span><i></i><span>✧</span><i></i><span>♥</span><i></i><span>✧</span><i></i><span>✦</span>
+        </div>
+
+        <div class="memory-single-stage">
+          <span class="memory-floating memory-floating-one" aria-hidden="true">✧</span>
+          <span class="memory-floating memory-floating-two" aria-hidden="true">♥</span>
+          <span class="memory-floating memory-floating-three" aria-hidden="true">✦</span>
+          <figure class="memory-keepsake">
+            <div class="memory-photo-pin" aria-hidden="true"><span>♥</span></div>
+            <div class="memory-photo-mat">
+              <img class="memory-photo" src="images/aduu-memory.webp" alt="A couple standing close together and looking out over a misty green valley." loading="eager" />
+            </div>
+            <figcaption>
+              <span class="memory-caption-kicker">A little piece of forever</span>
+              <strong>A moment worth keeping.</strong>
+              <span class="memory-caption-heart" aria-hidden="true">♥</span>
+            </figcaption>
+          </figure>
+          <p class="memory-handwritten">One frame. Countless Memories.</p>
+        </div>
+
+        <div class="memory-love-note">
+          <span aria-hidden="true">❧</span>
+          <p>A Memory that never gets old.</p>
+          <span aria-hidden="true">❧</span>
+        </div>
+
+        <p class="memories-footer">A memory that needs no introduction. <span>♥</span></p>
+        <div class="letter-next-wrap memories-next-wrap">
+          <button class="open-button" id="openVideoButton" type="button">
+            <span>A little video, just for you</span><span class="button-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen video-screen hidden" id="videoScreen" aria-labelledby="videoTitle">
+      <button class="back-button" id="backToMemoriesFromVideoButton" type="button">← Back to our memories</button>
+      <div class="video-wrap">
+        <div class="letter-heading video-heading">
+          <p class="eyebrow">A private little premiere · just for you</p>
+          <h2 id="videoTitle">A little <span>message</span> for Adii</h2>
+          <p class="video-intro">Some thoughts are too special for a simple text. So here's a little moment, saved just for you, my Sunflower.</p>
+        </div>
+
+        <div class="video-theatre">
+          <div class="theatre-marquee" aria-hidden="true">
+            <span>✦</span><b>NOW SHOWING</b><span>✦</span><i>JUST FOR ADii</i><span>✦</span>
+          </div>
+          <div class="theatre-curtains" aria-hidden="true">
+            <span class="curtain curtain-left"></span>
+            <span class="curtain curtain-right"></span>
+          </div>
+          <div class="film-stage">
+            <div class="film-holes film-holes-top" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="video-frame">
+              <div class="video-placeholder" id="videoPlaceholder">
+                <div class="placeholder-halo" aria-hidden="true"></div>
+                <span class="placeholder-spark placeholder-spark-one" aria-hidden="true">✦</span>
+                <span class="placeholder-spark placeholder-spark-two" aria-hidden="true">✧</span>
+                <span class="placeholder-film-icon" aria-hidden="true">🎞️</span>
+                <p class="placeholder-script">A moment, made just for you</p>
+                <p class="placeholder-caption">Your little video will appear here.</p>
+                <span class="placeholder-hearts" aria-hidden="true">♥　✧　♥</span>
+              </div>
+              <video id="aduuVideo" class="aduu-video" controls playsinline preload="metadata" hidden>
+                <source src="videos/aduu-special-video.mp4" type="video/mp4" />
+                Your browser does not support HTML video.
+              </video>
+            </div>
+            <div class="film-holes film-holes-bottom" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="theatre-footnote"><span>❧</span> A little piece of my thoughts, on film <span>❧</span></div>
+        </div>
+
+        <div class="video-love-note">
+          <div class="video-note-santa" aria-hidden="true">🎅🏻</div>
+          <p class="video-note-kicker">A front-row seat for my favourite person</p>
+          <h3>Whenever you're ready, press play.</h3>
+          <p>Take your time, smile a little, and know that this was made with you in mind.</p>
+          <label class="upload-button video-upload-button" for="videoUpload">Choose your video <span>▶</span></label>
+          <input id="videoUpload" type="file" accept="video/mp4,video/webm,video/quicktime,video/*" hidden />
+          <p class="video-status" id="videoStatus" aria-live="polite">To include it in the website, add your MP4 to the <strong>videos</strong> folder and name it <strong>aduu-special-video.mp4</strong>.</p>
+        </div>
+
+        <p class="video-footer">For all the moments I wish I could wrap up and give you. <span>♥</span></p>
+        <div class="letter-next-wrap video-next-wrap">
+          <button class="open-button" id="openFinaleButton" type="button">
+            <span>Now, one last Christmas surprise</span><span class="button-arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen finale-screen hidden" id="finaleScreen" aria-labelledby="finaleTitle">
+      <button class="back-button" id="backToVideoButton" type="button">← Back to your little video</button>
+      <div class="finale-wrap">
+        <div class="finale-heading">
+          <p class="eyebrow">The last little wonder of this Christmas</p>
+          <h2 id="finaleTitle">Merry Christmas, <span>Adii</span></h2>
+          <p class="finale-subtitle">A little magic, just for my Sunflower.</p>
+        </div>
+
+        <div class="finale-layout">
+          <div class="tree-scene" aria-label="A glowing Christmas tree surrounded by presents">
+            <div class="tree-halo" aria-hidden="true"></div>
+            <div class="tree-star" aria-hidden="true">✦</div>
+            <svg class="christmas-tree" viewBox="0 0 340 390" role="img" aria-label="Decorated Christmas tree with glowing lights">
+              <defs>
+                <linearGradient id="treeGreen" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3b8b5b" />
+                  <stop offset=".55" stop-color="#17633f" />
+                  <stop offset="1" stop-color="#0b422e" />
+                </linearGradient>
+                <linearGradient id="treeGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff0b8" />
+                  <stop offset="1" stop-color="#bd7b2d" />
+                </linearGradient>
+                <filter id="treeGlow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <path class="tree-branch tree-branch-top" d="M170 35 L115 124 L145 116 L91 191 L128 181 L65 269 L275 269 L212 181 L249 191 L195 116 L225 124 Z" fill="url(#treeGreen)"/>
+              <path class="tree-branch tree-branch-middle" d="M170 101 L91 213 L131 203 L49 300 L291 300 L209 203 L249 213 Z" fill="url(#treeGreen)"/>
+              <path class="tree-branch tree-branch-bottom" d="M170 173 L61 306 L115 294 L28 350 L312 350 L225 294 L279 306 Z" fill="url(#treeGreen)"/>
+              <path d="M170 348 L170 386" stroke="#8c4b2d" stroke-width="25" stroke-linecap="round"/>
+              <path d="M121 142 Q231 158 111 220 Q67 245 231 273 Q290 292 107 323" fill="none" stroke="#e8bd68" stroke-width="4" stroke-linecap="round" opacity=".92"/>
+              <path d="M121 142 Q231 158 111 220 Q67 245 231 273 Q290 292 107 323" fill="none" stroke="#fff0bb" stroke-width="1.5" stroke-dasharray="2 13" stroke-linecap="round"/>
+              <g class="tree-baubles">
+                <circle cx="156" cy="145" r="9" fill="#c63d54"/><circle cx="203" cy="177" r="9" fill="#f1d18a"/>
+                <circle cx="108" cy="224" r="10" fill="#d94b60"/><circle cx="238" cy="241" r="10" fill="#f1d18a"/>
+                <circle cx="164" cy="263" r="10" fill="#c63d54"/><circle cx="91" cy="302" r="9" fill="#f1d18a"/>
+                <circle cx="261" cy="309" r="10" fill="#d94b60"/><circle cx="190" cy="333" r="9" fill="#f1d18a"/>
+              </g>
+              <g class="tree-lights" filter="url(#treeGlow)">
+                <circle cx="185" cy="122" r="4"/><circle cx="142" cy="187" r="4"/><circle cx="211" cy="219" r="4"/>
+                <circle cx="91" cy="267" r="4"/><circle cx="191" cy="287" r="4"/><circle cx="237" cy="333" r="4"/>
+                <circle cx="128" cy="332" r="4"/><circle cx="171" cy="211" r="4"/>
+              </g>
+            </svg>
+            <div class="tree-skirt" aria-hidden="true"></div>
+            <div class="tree-presents" aria-hidden="true">
+              <div class="present present-one"><i></i><b></b></div>
+              <div class="present present-two"><i></i><b></b></div>
+              <div class="present present-three"><i></i><b></b></div>
+            </div>
+            <div class="final-santa" aria-hidden="true"><span>🎅🏻</span><small>Ho ho ho!<br />Adii, this one's for you!</small></div>
+            <div class="tree-burst-ring" aria-hidden="true"></div>
+
+            <!-- One illustrated sleigh: the whole artwork travels as a single unit. -->
+            <div class="santa-flight" id="santaFlight" aria-hidden="true">
+              <div class="sleigh-callout">
+                <strong>HO HO HO!</strong>
+                <span>Special delivery for Adii!</span>
+              </div>
+              <svg class="sleigh-art" viewBox="0 0 560 190" role="img" aria-label="Santa flying in a red sleigh with reindeer and Christmas gifts">
+                <defs>
+                  <linearGradient id="sleighBodyRed" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#e85b69"/>
+                    <stop offset="1" stop-color="#8d1735"/>
+                  </linearGradient>
+                  <linearGradient id="sleighGold" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fff0bd"/>
+                    <stop offset="1" stop-color="#bf853e"/>
+                  </linearGradient>
+                  <linearGradient id="sleighFur" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fffefa"/>
+                    <stop offset="1" stop-color="#e5d8c7"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Fine reins connect the sleigh to the team. -->
+                <path d="M260 112 C292 91 315 96 344 101" fill="none" stroke="#e8c47e" stroke-width="3" stroke-linecap="round"/>
+                <path d="M260 119 C302 108 320 112 348 116" fill="none" stroke="#f8e2ad" stroke-width="1.3" stroke-linecap="round" opacity=".8"/>
+
+                <!-- Rear reindeer. -->
+                <g class="sleigh-deer sleigh-deer-back" transform="translate(-74 9) scale(.88)">
+                  <ellipse cx="405" cy="112" rx="27" ry="15" fill="#99633f"/>
+                  <path d="M421 110 Q431 91 438 81 L451 84 L445 116 L430 126Z" fill="#a66d45"/>
+                  <ellipse cx="451" cy="78" rx="14" ry="12" fill="#b97c4c"/>
+                  <ellipse cx="463" cy="82" rx="7" ry="5" fill="#e9c39a"/>
+                  <circle cx="454" cy="75" r="2.1" fill="#2d1a16"/>
+                  <path d="M445 67 Q434 51 439 39 M439 51 L426 46 M440 57 L428 62 M455 66 Q464 51 460 41 M460 52 L472 46" fill="none" stroke="#80512f" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M390 122 L385 150 M407 123 L411 150 M432 119 L436 147" fill="none" stroke="#80512f" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M376 105 Q366 99 359 103" fill="none" stroke="#80512f" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="469" cy="84" r="3.5" fill="#9f3146"/>
+                </g>
+
+                <!-- Front reindeer. -->
+                <g class="sleigh-deer sleigh-deer-front">
+                  <ellipse cx="405" cy="112" rx="27" ry="15" fill="#99633f"/>
+                  <path d="M421 110 Q431 91 438 81 L451 84 L445 116 L430 126Z" fill="#a66d45"/>
+                  <ellipse cx="451" cy="78" rx="14" ry="12" fill="#b97c4c"/>
+                  <ellipse cx="463" cy="82" rx="7" ry="5" fill="#e9c39a"/>
+                  <circle cx="454" cy="75" r="2.1" fill="#2d1a16"/>
+                  <path d="M445 67 Q434 51 439 39 M439 51 L426 46 M440 57 L428 62 M455 66 Q464 51 460 41 M460 52 L472 46" fill="none" stroke="#80512f" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M390 122 L385 150 M407 123 L411 150 M432 119 L436 147" fill="none" stroke="#80512f" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M376 105 Q366 99 359 103" fill="none" stroke="#80512f" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="469" cy="84" r="3.5" fill="#9f3146"/>
+                </g>
+
+                <!-- Presents stacked behind Santa. -->
+                <g class="sleigh-load">
+                  <rect x="55" y="78" width="39" height="32" rx="3" fill="#d94b60" stroke="#ffe3aa" stroke-width="1.5"/>
+                  <path d="M73 78 V110 M55 87 H94" stroke="#f6d28c" stroke-width="5"/>
+                  <path d="M67 77 Q61 66 70 66 Q78 66 74 78 M75 77 Q81 65 88 69 Q92 75 78 80" fill="none" stroke="#ffe7b1" stroke-width="3"/>
+                  <rect x="98" y="64" width="48" height="46" rx="3" fill="#d6a354" stroke="#fff0c7" stroke-width="1.5"/>
+                  <path d="M120 64 V110 M98 76 H146" stroke="#9a1e3b" stroke-width="6"/>
+                  <path d="M112 63 Q105 50 115 51 Q124 52 121 64 M122 63 Q129 49 137 55 Q140 61 125 66" fill="none" stroke="#9a1e3b" stroke-width="3.5"/>
+                </g>
+
+                <!-- Sleigh body and gold runner. -->
+                <path d="M38 119 Q61 151 169 153 Q234 153 269 122 L257 107 Q194 132 91 117Z" fill="url(#sleighBodyRed)" stroke="#f5d18b" stroke-width="3"/>
+                <path d="M34 150 Q75 174 177 169 Q245 165 278 132" fill="none" stroke="url(#sleighGold)" stroke-width="7" stroke-linecap="round"/>
+                <path d="M34 150 Q20 160 38 170 Q54 180 86 175" fill="none" stroke="#e7bd73" stroke-width="5" stroke-linecap="round"/>
+                <path d="M55 122 Q145 145 250 116" fill="none" stroke="#ffbd9c" stroke-width="2" opacity=".7"/>
+
+                <!-- Santa: hat, face, beard and red coat. -->
+                <path d="M132 103 Q135 77 161 75 Q190 75 199 111 L194 132 L125 132Z" fill="#b92745" stroke="#7e1730" stroke-width="2"/>
+                <ellipse cx="164" cy="69" rx="24" ry="25" fill="#f5d0ad"/>
+                <path d="M143 73 Q145 91 164 94 Q184 91 187 72 Q183 105 163 106 Q145 100 143 73Z" fill="url(#sleighFur)"/>
+                <path d="M139 59 Q141 34 171 36 Q190 38 194 62 Q174 51 156 58 Q146 62 139 59Z" fill="#bd2645" stroke="#842039" stroke-width="2"/>
+                <path d="M139 60 Q164 52 193 63" fill="none" stroke="#fff8e9" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="174" cy="35" r="9" fill="#fff8e9"/>
+                <circle cx="156" cy="68" r="2.2" fill="#342127"/>
+                <circle cx="173" cy="68" r="2.2" fill="#342127"/>
+                <path d="M159 80 Q165 85 172 80" fill="none" stroke="#9b3d48" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M147 91 Q163 103 181 91" fill="none" stroke="#fffaf0" stroke-width="6" stroke-linecap="round"/>
+                <path d="M154 104 L176 104" stroke="#e8bd68" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="scene-sparkle sparkle-a" aria-hidden="true">✧</span>
+            <span class="scene-sparkle sparkle-b" aria-hidden="true">✦</span>
+            <span class="scene-sparkle sparkle-c" aria-hidden="true">✧</span>
+          </div>
+
+          <article class="final-message-card">
+            <div class="message-card-topper" aria-hidden="true">❧</div>
+            <p class="message-kicker">One wish, from my thoughts</p>
+            <p class="final-script">My Sunflower,</p>
+            <p>May life bring you every beautiful thing you've been wishing for. May your days be full of laughter, your dreams find their way to you, and your heart always feel loved.</p>
+            <p>Thank you for being you, Adii. No matter how many Christmases come and go, you'll always have a special place in my life.</p>
+            <p class="final-home-line">YOU ARE MY HOME. <span>♥</span></p>
+            <button class="wish-button" id="makeWishButton" type="button">Make a little Christmas wish <span>✧</span></button>
+            <div class="wish-reveal" id="wishReveal" hidden role="status" aria-live="polite">
+              <span>✨</span>
+              <p>I hope this Christmas is as lovely as the happiness you bring into everyones world. Keep shining, my Sunflower. ❤️</p>
+            </div>
+            <p class="final-signoff">Merry Christmas, Adii <span>♡</span></p>
+          </article>
+        </div>
+
+        <div class="finale-bottom-actions">
+          <button class="replay-button" id="replayStoryButton" type="button">↺ Relive the little Christmas story</button>
+        </div>
+        <p class="finale-footnote">Made especially for Adii, with love and a little Christmas magic.</p>
+      </div>
+    </section>
+  </main>
+
+  <audio id="wishMusic" preload="auto" loop>
+    <source src="music/christmas-wish.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
