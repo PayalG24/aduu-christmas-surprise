@@ -1,4 +1,58 @@
 const coverScreen = document.getElementById('coverScreen');
+// =====================================
+// SECRET FOUR-DIGIT CHRISTMAS PIN
+// =====================================
+
+const pinScreen = document.getElementById('pinScreen');
+const pinForm = document.getElementById('pinForm');
+const pinInput = document.getElementById('pinInput');
+const pinError = document.getElementById('pinError');
+const pinCard = document.querySelector('.pin-card');
+
+// CHANGE THIS TO YOUR OWN SECRET PIN
+const CORRECT_PIN = "0926";
+
+pinForm.addEventListener('submit', function(event) {
+
+    event.preventDefault();
+
+    const enteredPin = pinInput.value.trim();
+
+    if (enteredPin === CORRECT_PIN) {
+
+        pinError.textContent = '';
+
+        // Remove the PIN screen.
+        pinScreen.classList.add('hidden');
+
+        // Reveal the original Christmas entrance.
+        coverScreen.classList.remove('hidden');
+
+        // Unlock scrolling.
+        document.documentElement.classList.remove('pin-locked');
+        document.body.classList.remove('pin-locked');
+
+        pinInput.value = '';
+
+        window.scrollTo(0, 0);
+
+    } else {
+
+        pinError.textContent =
+            "Oops! That's not our secret PIN. Try again, My Sunflower! ❤️";
+
+        pinInput.value = '';
+        pinInput.focus();
+
+        pinCard.classList.remove('pin-shake');
+
+        void pinCard.offsetWidth;
+
+        pinCard.classList.add('pin-shake');
+    }
+
+});
+
 const letterScreen = document.getElementById('letterScreen');
 const openLetterButton = document.getElementById('openLetterButton');
 const backButton = document.getElementById('backButton');

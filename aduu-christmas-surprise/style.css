@@ -1543,3 +1543,202 @@ h1 span { color: #ffe4b6; text-shadow: 0 4px 28px rgba(255, 205, 151, .18); }
   .finale-screen.wish-made .santa-flight { opacity: 1; visibility: visible; transform: translate3d(0,0,0); }
   .wish-particle { opacity: 1; transform: translate(-50%,-50%) scale(1); }
 }
+
+/* =====================================
+   FULL-SCREEN CHRISTMAS PIN LOCK
+===================================== */
+
+/* Completely lock the website behind the PIN screen */
+html.pin-locked,
+body.pin-locked {
+    height: 100%;
+    overflow: hidden !important;
+    overscroll-behavior: none;
+}
+
+body.pin-locked main > .screen {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* PIN screen covers the entire browser window */
+.pin-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100dvh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 1.5rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(211, 67, 91, .4),
+            transparent 55%
+        ),
+        linear-gradient(145deg, #941f3b, #641329 60%, #350b1b);
+}
+
+.pin-card {
+    width: min(100%, 460px);
+    padding: 2.8rem 2rem;
+    color: #6c3140;
+    text-align: center;
+
+    border: 1px solid #e6c47e;
+    border-radius: 24px;
+
+    background: linear-gradient(145deg, #fff8ec, #f4e2d2);
+
+    box-shadow:
+        0 25px 75px rgba(25, 0, 10, .4),
+        inset 0 0 0 5px rgba(255,255,255,.35);
+
+    animation: pin-appear .8s ease both;
+}
+
+.pin-heart {
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 1.4rem;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    border: 2px solid #efcf91;
+
+    color: #fff0d5;
+    background: linear-gradient(135deg, #d94761, #78182f);
+
+    font-size: 1.8rem;
+
+    box-shadow: 0 8px 22px rgba(126, 24, 49, .25);
+}
+
+.pin-card h2 {
+    margin: .6rem 0;
+    color: #801d38;
+    font-size: clamp(2.7rem, 8vw, 3.7rem);
+}
+
+.pin-card h2 span {
+    color: #bd465c;
+    font-style: italic;
+}
+
+.pin-description {
+    max-width: 340px;
+    margin: 1rem auto 1.7rem;
+
+    color: #87645e;
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.pin-card label {
+    display: block;
+    margin-bottom: .8rem;
+
+    color: #81213a;
+    font-size: .7rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.pin-card input {
+    display: block;
+    width: min(100%, 230px);
+    margin: 0 auto;
+
+    padding: .9rem 1rem;
+
+    border: 1px solid #d8b58c;
+    border-radius: 12px;
+    outline: none;
+
+    color: #8e1f3b;
+    background: #fffdf8;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 600;
+    letter-spacing: .7em;
+    text-align: center;
+}
+
+.pin-card input:focus {
+    border-color: #ad3450;
+    box-shadow: 0 0 0 4px rgba(173, 52, 80, .1);
+}
+
+.pin-card .open-button {
+    width: min(100%, 280px);
+    margin-top: 1.3rem;
+}
+
+.pin-error {
+    min-height: 1.3rem;
+    margin: .8rem 0 0;
+
+    color: #b32342;
+    font-size: .78rem;
+}
+
+.pin-footer {
+    margin: 1.4rem 0 0;
+
+    color: #a27668;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.5rem;
+}
+
+@keyframes pin-appear {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.pin-shake {
+    animation: pin-shake .35s ease;
+}
+
+@keyframes pin-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-7px); }
+    50% { transform: translateX(7px); }
+    75% { transform: translateX(-4px); }
+}
+
+@media (max-width: 500px) {
+    .pin-card {
+        padding: 2.2rem 1.3rem;
+    }
+
+    .pin-description {
+        font-size: 1.12rem;
+    }
+}
+
+/* Improve password screen eyebrow readability */
+.pin-card p.eyebrow {
+    color: #982640 !important;
+    opacity: 1 !important;
+}

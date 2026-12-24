@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="pin-locked">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,13 +10,61 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="pin-locked">
   <div class="ambient-glow ambient-glow-one" aria-hidden="true"></div>
   <div class="ambient-glow ambient-glow-two" aria-hidden="true"></div>
   <div class="stars" aria-hidden="true"></div>
   <div class="snowfall" id="snowfall" aria-hidden="true"></div>
 
   <main>
+    <!-- SECRET PIN SCREEN -->
+    <section class="pin-screen" id="pinScreen">
+
+        <div class="pin-card">
+
+            <div class="pin-heart">♥</div>
+
+            <p class="eyebrow">A LITTLE SECRET CHRISTMAS SURPRISE</p>
+
+            <h2>Only for <span>you</span></h2>
+
+            <p class="pin-description">
+                A little wonderland is waiting for you,
+                My Sunflower. But first, tell me our secret code.
+            </p>
+
+            <form id="pinForm">
+
+                <label for="pinInput">Enter your secret PIN</label>
+
+                <input
+                    type="password"
+                    id="pinInput"
+                    inputmode="numeric"
+                    pattern="[0-9]{4}"
+                    minlength="4"
+                    maxlength="4"
+                    placeholder="● ● ● ●"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="open-button">
+                    Unlock my surprise <span>→</span>
+                </button>
+
+                <p id="pinError" class="pin-error" role="alert"></p>
+
+            </form>
+
+            <p class="pin-footer">
+                A secret made just for you 🌻
+            </p>
+
+        </div>
+
+    </section>
+
     <section class="screen cover-screen" id="coverScreen">
       <div class="top-note"><span class="tiny-star">✦</span> A LITTLE CHRISTMAS STORY <span class="tiny-star">✦</span></div>
       <div class="santa-buddy" aria-hidden="true">
